@@ -1,9 +1,10 @@
 from datetime import datetime, timedelta
 
 class Notification:
-  def __init__(self, user_id: str, message: str, send_at: datetime):
+  def __init__(self, user_id: str, message: str, priority: str,  send_at: datetime):
     self.user_id = user_id
     self.message = message
+    self.priority = priority
     self.send_at = send_at
 
   def send(self):
